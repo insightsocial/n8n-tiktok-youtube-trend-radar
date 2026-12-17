@@ -85,7 +85,7 @@ Short. Remove `include` from `YouTube: top Shorts` to save the engagement credit
 rank by views alone, with likes and comments blank.
 
 A weekday schedule is about 22 runs a month: at most about 3,740 credits with one transcript, or
-1,540 without. Pro includes 10,000 credits a month. The free plan's 500 covers at least seven runs
+1,540 without. Pro includes 10,000 API credits a month. The free plan's 500 covers at least seven runs
 without transcripts. If someone made the same search within the last hour, the shared cache can
 answer it for less. Plans are at [insightsocial.app/pricing](https://www.insightsocial.app/pricing).
 
